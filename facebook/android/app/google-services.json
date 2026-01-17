@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "26878558077",
+    "project_id": "facebook-clone-ec01b",
+    "storage_bucket": "facebook-clone-ec01b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:26878558077:android:4219502ea59528c7529614",
+        "android_client_info": {
+          "package_name": "com.example.facebook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVjUpoo2s3O3d8Trno3McLUSL3OT2eXe0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
